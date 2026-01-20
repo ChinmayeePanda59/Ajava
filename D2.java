@@ -6,12 +6,12 @@ class D2{
         Random r = new Random();
         int target = r.nextInt(50);
 
-        System.out.println("In total, You have only two attempts!!");
+        System.out.println("In total, You have only five attempts!!");
 
         while(true){
             System.out.println("Enter a number ");
             int guess = sc.nextInt();
-            if(count == 2){
+            if(count == 5){
                 System.out.println("No attempts left");
                 break;
             }
@@ -21,10 +21,10 @@ class D2{
                 break;
             }
             else if(guess>target){
-                System.out.println("The number is lower....Guess again");
+                System.out.println("The target is less than your number....Guess again");
             }
             else{
-                System.out.println("The number is higher...Guess again");
+                System.out.println("The target is greater than your number ...Guess again");
             }
             count++;
             
